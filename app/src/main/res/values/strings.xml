@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GrsApp7</string>
+    <string name="nav_glide">Glide</string>
+    <string name="nav_picasso">Picasso</string>
+    <string name="nav_coil">Coil</string>
+    <string name="image_desc">Loaded image</string>
+</resources>
